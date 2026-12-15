@@ -4,6 +4,8 @@ This repository contains the code used for the analysis presented in my bachelor
 ## Code Modules  
 ### Model data download  
 Final_Model_download.ipynb (Jupyter notebook)  
+> [!NOTE]
+>The output of this notebook was shortened in this repository for better readability.  
 - Reads in ship coordinates with timestamps and projects these into native model grid.
   - Tracking files:
     - arctic_tracking.csv: Contains all coordinates of RV Polarstern from timestamps where there is data in visiometer measurement datasets and SYNOP observations (Used for download of CARRA reanalysis visibility data).
