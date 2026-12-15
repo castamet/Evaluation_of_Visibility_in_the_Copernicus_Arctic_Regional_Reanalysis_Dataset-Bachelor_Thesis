@@ -88,5 +88,5 @@ Datasets contained in this repository and mentioned above:
 - 2matched_forecast_values.csv: CARRA forecast visibility as model grid-cell value closest to the position of the ship
 - model_pressure_levels_rh_t_matched.csv: RH and temperature values on multiple pressure levels in CARRA for grid-cell closest to RV Polarstern's position at the time of launch  
 >[!NOTE]
-> - the following csv is not included in the repository as it exceeds GitHubs upload size limit.  
+> The following csv is not included in the repository as it exceeds GitHubs upload size limit. However, it can be created using after downloading the radiosonde data from Pangaea (DOIs see above) and using Radiosondes-Copy1.ipynb  
 - merged_model_mismatch_soundings1.csv: Sounding measurement data from radiosonde launches onboard RV Polarstern, filtered as described in the Radiosondes-Copy1.ipynb section.  
