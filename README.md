@@ -15,7 +15,6 @@ Final_Model_download.ipynb (Jupyter notebook)
 - Cuts downloaded data into subsets containing ship positions with buffer of ~20 km around ship position.  
 - Saves subsets.  
 - Writes csv file with CARRA grid-cell model values closest to position of ship.
-  - 
 - Applies haversine-distance calculation to subsets to save visibility minimum within radius for each timestep into another csv file.  
 
 ### Data preparation of observation data  
